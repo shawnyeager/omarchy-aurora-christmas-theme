@@ -2,7 +2,7 @@
 
 A dark [Omarchy](https://omarchy.org/) theme built around the *Aurora* Christmas wallpaper and animated cabin loop by **[Nesh3d (`@neshath`)](https://github.com/neshath)** from [neshath/Wallpapers (`Christmas/`)](https://github.com/neshath/Wallpapers/tree/main/Christmas). All rights to the original wallpaper artwork remain with the creator.
 
-![Aurora Cabin wallpaper](backgrounds/1-aurora-cabin.webp)
+![Aurora Christmas desktop preview](preview.jpg)
 
 ## What's included
 
